@@ -7,7 +7,7 @@ These are projects I completed during my C# and .NET Framework course.
 GitHub Repository:
 https://github.com/sharonkk1990/StudentDatabase1
 
-This project demonstrates the Entity Framework Code First approach. A Student model was created and Entity Framework automatically generated the database and table structure. Student records are stored in a SQL database using C# and Entity Framework 6.
+This project demonstrates the Entity Framework Code. A Student model was created and Entity Framework automatically generated the database and table structure. Student records are stored in a SQL database using C# and Entity Framework 6.
 
 ## Employee Comparison App
 
